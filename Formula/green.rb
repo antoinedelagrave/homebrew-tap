@@ -1,8 +1,8 @@
 class Green < Formula
   desc "Terminal UI for AirDrop: send files, folders and URLs to nearby Apple devices"
   homepage "https://github.com/antoinedelagrave/green"
-  url "https://github.com/antoinedelagrave/green/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "630a86a83189e9dfa8046227ef83f52e957094e3d4853927a9718f6d477b7e19"
+  url "https://github.com/antoinedelagrave/green/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "a4b366792f5f3fce93d5f04b7ae0a64f13851f53b16d641ff32ad31fa6b8823d"
   license "MIT"
 
   depends_on "rust" => :build
