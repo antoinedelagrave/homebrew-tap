@@ -1,6 +1,6 @@
 cask "hbar" do
-  version "0.1.1"
-  sha256 "eab328ec3ea170f39f0a618f4db6ba931a471337ab8a46f71de9baf1aba7809b"
+  version "0.2.0"
+  sha256 "44f89dd02d840132e2a3efd05e0abd7b1760970245b5ca4364717d3ffb94afed"
 
   url "https://github.com/antoinedelagrave/hbar/archive/refs/tags/v#{version}.tar.gz"
   name "Hbar"
