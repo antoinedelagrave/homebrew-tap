@@ -4,7 +4,7 @@ cask "hbar" do
 
   url "https://github.com/antoinedelagrave/hbar/archive/refs/tags/v#{version}.tar.gz"
   name "Hbar"
-  desc "Menu bar LaTeX equations to drag into slides, re-editable, LaTeXiT-compatible"
+  desc "Menu bar LaTeX equations to drag into slides, re-editable and customizable."
   homepage "https://github.com/antoinedelagrave/hbar"
 
   depends_on macos: :sonoma
